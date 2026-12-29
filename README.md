@@ -1,6 +1,9 @@
+<p align="center">
+  <img src="github-banner.png" width="100%">
+</p>
 # Hey, I'm Anunay Pal! 👋
 
-### Aspiring Associate Product Manager | Product Enthusiast | Business & Technology
+### Aspiring Product Manager | Product Enthusiast | Business & Technology
 
 I enjoy understanding user problems, exploring business opportunities and translating ideas into meaningful product experiences.
 
