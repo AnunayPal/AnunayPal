@@ -45,29 +45,7 @@ With an MBA in International Business & Marketing and a background in Human Reso
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
 
-## 🚀 Featured Projects
-
-### 1. SkillMatch — Job Description Skill Gap Analyzer
-
-A product concept designed to help job seekers understand how their skills align with job requirements.
-
-- Job description analysis.
-- Candidate skill matching.
-- Skill gap identification.
-- Job fit scoring.
-- Personalised learning roadmap.
-
-**Tech:** HTML, CSS, JavaScript
-
-[Explore Repository](https://github.com/AnunayPal/skillmatch)
-
-### 2. LearnPath
-
-A project focused on helping users explore structured learning and career development opportunities.
-
-[Explore Repository](YOUR_LEARNPATH_REPOSITORY_URL)
-
-### 3. ## 💼 Projects & Practical Work
+## 💼 Projects & Practical Work
 
 ### 1. SkillMatch — Job Description Skill Gap Analyzer
 A product designed to help job seekers evaluate their skills against job requirements and identify areas for improvement.
