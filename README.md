@@ -1,7 +1,7 @@
 <p align="center">
   <img src="github-banner.png" width="100%" alt="AP Banner">
 </p>
-# Hey, I'm Anunay Pal! 👋
+Hey, I'm Anunay Pal! 👋
 
 ### Aspiring Product Manager | Product Enthusiast | Business & Technology
 
